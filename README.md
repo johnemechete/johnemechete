@@ -1,4 +1,4 @@
-## 🧠 **John Emechete — Data Science Enthusiast | Engineer**
+## **John Emechete — Data Science Enthusiast | Engineer**
 
 ### 👋 Hi there!
 I’m **John Emechete**, a passionate **data science enthusiast** with an engineering background.  
@@ -41,10 +41,10 @@ My work blends technical precision with creativity — turning data into somethi
 ---
 
 ### 📫 Let’s Connect
-- **LinkedIn:** [linkedin.com/in/john-emechete](#)  
-- **Medium:** [medium.com/@johnemechete](#)  
-- **Email:** johnemechete@example.com  
+- **LinkedIn:** [linkedin.com/in/john-emechete-gmnse-78aa431a5](https://www.linkedin.com/in/john-emechete-gmnse-78aa431a5/)  
+- **Medium:** [medium.com/@johnemechete_3592](https://medium.com/@johnemechete_3592)  
+- **Email:** [johnemechete@gmail.com](mailto:johnemechete@gmail.com)
 
 ---
 
-#### 💚💙 *Emerald Green, Royal Blue, and Silver — my colors for growth, strength, and clarity.*
+#### 💚💙 *Evolving through learning, building through data, growing through insight.*
