@@ -1,4 +1,4 @@
-## **John Emechete — Data Science Enthusiast | Engineer**
+# John Emechete — Data Science Enthusiast | Engineer
 
 ### 👋 Hi there!
 I’m **John Emechete**, a passionate **data science enthusiast** with an engineering background.  
@@ -18,11 +18,9 @@ My work blends technical precision with creativity — turning data into somethi
 ### 🚀 Featured Projects
 | Project | Description | Tools |
 |----------|--------------|--------|
-| [**Portfolio Risk Management**](#) | Analyzing and simulating crypto asset portfolios to measure risk and return | Python, Pandas, NumPy, Matplotlib |
-| [**Predicting Computer Prices**](#) | Built linear and multiple regression models to estimate computer prices | Python, Scikit-learn |
-| [**Customer Insights Dashboard**](#) | Interactive dashboard visualizing customer behavior and key metrics | Power BI, SQL |
-
-*(More data projects coming soon!)*
+| [**Maji Ndogo Regression Analysis**](https://github.com/johnemechete/Maji-Ndogo-Regression-Analysis) | Regression analysis on environmental factors affecting crop yield in Maji Ndogo | Python, Jupyter Notebook, Pandas, Matplotlib |
+| [**Predicting Computer Prices**](https://github.com/johnemechete/Simple-Linear-Regression) | Built a simple linear regression model to estimate computer prices | Python, Scikit-learn |
+| *(More projects in progress…)* | I’m actively developing more data science projects, including credit risk analysis and interactive dashboards | Python, Power BI, SQL |
 
 ---
 
@@ -34,7 +32,7 @@ My work blends technical precision with creativity — turning data into somethi
 ---
 
 ### 🎯 Fun Facts
-- ⚙️ I studied **Mechanical Engineering**  
+- ⚙️ Studied **Mechanical Engineering**  
 - 🧾 Certified in **PMP, HRM, Customer Service, and HSE**  
 - 🎶 I enjoy music, drawing, and I’m a proud **Manchester United fan**
 
