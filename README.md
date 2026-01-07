@@ -32,9 +32,8 @@ My work blends technical precision with creativity — turning data into somethi
 ---
 
 ### 🎯 Fun Facts
-- ⚙️ Studied **Mechanical Engineering**  
-- 🧾 Certified in **PMP, HRM, Customer Service, and HSE**  
-- 🎶 I enjoy music, drawing, and I’m a proud **Manchester United fan**
+- ⚙️ Studied **Mechanical Engineering**   
+- 🎶 I enjoy music, drawing, and I’m a proud **believer in Christ**.
 
 ---
 
